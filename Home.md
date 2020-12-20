@@ -9,7 +9,9 @@ Authors:
 Liron Asaraf
 
 ***********
-הסבר איך להפעיל
+How To Play The Game:
+in order to play the game you need to go into the project file location inside the termianl/cmd and write in the next format:
+ java -jar Ex2.jar "id" "scenario" and the desired scenario will run with the desired id registered else wise you can run the Ex2 class inside the src/gameClient package and you will need to sign in with your id and desired scenario , have fun playing the game 👍 
 ***********
 How to play the game methods:
 moveAgants- we want to make the agents move foreword to the closet pokemon he will find, this function helps us "tell" the agent to move by collecting them first, and "tell" them to which edge go.
