@@ -11,16 +11,23 @@ Liron Asaraf
 ***********
 הסבר איך להפעיל
 ***********
+How to play the game methods:
+moveAgants- we want to make the agents move foreword to the closet pokemon he will find, this function helps us "tell" the agent to move by collecting them first, and "tell" them to which edge go.
 
-***********
-סיכום על הפתרון
-***********
+findEdge – to make the game more useful and get the highest grade we need first to find where are the pokemons on the graph, this function helps us to find the pokemons in the game by using HashSet, we search on the graph and save all the pokemons we found.
+
+nextNode- this function helps us to find the shortest path to the next pokemons, then the agent can go to the closet pokemon that he finds.
+We collect all the "GeoLocation" we found to every pokemon and then we search the shortest path to that point.
+
+Jsontograph- in this function we take all the details we need for the game, the graph we play, agent ID, and where we want to put our agent.
+
+Init – we init the game every time the game stops, he init the graph, the pokemons, and the agent every time.
 
 
 
-and our grade scores are 
-***********
-stage     	  grade	            moves            id
+
+and our grade scores are 🥇 
+stage      	  grade	            moves            id
 
 ***
 
